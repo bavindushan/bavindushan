@@ -21,9 +21,9 @@
   <img align="right" top="500" height="300" width="400" alt="GIF" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif">
 </a>
 
-- 🔭 I’m currently working as **Software Engineer Intern & Linux System Administrator**
+- 🔭 I’m currently working as **Trainee DevOps Engineer at Epic Technologies**
 
-- 🌱 I’m currently learning **Kubernaties & Ansible**
+- 🌱 I’m currently learning **MLOps & IaC**
 
 - 👨‍💻 All of my projects are available at [My Portfolio](https://bavindushan.github.io/My-Portfolio-2/)
 
