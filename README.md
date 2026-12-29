@@ -1,6 +1,6 @@
   
 <h1 align="center"> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px />Hi 👋, I'm Bavindu Shan</h1>
-<p align="center" style="font-family: 'Times New Roman', serif; font-style: italic;">A passionate DevSecOps Engineer from Sri Lanka</p>
+<p align="center" style="font-family: 'Times New Roman', serif; font-style: italic;">A Platform & AI Engineer from Sri Lanka</p>
 
 
 
@@ -21,9 +21,9 @@
   <img align="right" top="500" height="300" width="400" alt="GIF" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif">
 </a>
 
-- 🔭 I’m currently working as **Trainee DevOps Engineer at Epic Technologies**
+- 🔭 I’m currently working as **Platform & AI Engineer at Lyceum Global Holdings**
 
-- 🌱 I’m currently learning **MLOps & IaC**
+- 🌱 I’m currently learning **MLOps & Cyber Security**
 
 - 👨‍💻 All of my projects are available at [My Portfolio](https://bavindushan.github.io/My-Portfolio-2/)
 
